@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="page-body">
+    <view class="page-section page-section-spacing">
+      <view class="section-title">数据上报</view>
+      <view class="text-box" scroll-y="true" scroll-top="{{scrollTop}}">
+        <text>{{deviceText}}</text>
+      </view>
+    </view>
+    <view class="page-section page-section-spacing">
+      <view class="section-title">设备日志</view>
+      <view class="text-box" scroll-y="true" scroll-top="{{scrollTop}}">
+        <text>{{deviceState}}</text>
+      </view>
+    </view>
+  </view>
+</view>

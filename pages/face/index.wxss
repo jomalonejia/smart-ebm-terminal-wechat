@@ -1,0 +1,41 @@
+.page-body {
+  padding: 20rpx; /* 添加安全边距 */
+}
+
+.btn-area {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap; /* 允许换行 */
+  gap: 20rpx; /* 按钮间距 */
+  max-width: 80%; /* 最大宽度限制 */
+  width: auto; /* 自适应内容 */
+  padding: 0 20rpx; /* 内边距 */
+}
+
+.btn {
+  margin: 0; /* 重置默认边距 */
+  flex: 1; /* 自动伸缩 */
+  min-width: 200rpx; /* 最小宽度 */
+  max-width: 300rpx; /* 最大宽度 */
+  white-space: nowrap; /* 防止文字换行 */
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+  padding-left: 10rpx;
+  border-left: 6rpx solid #07C160; /* 左侧装饰条 */
+}
+
+.page-section{
+  margin-top: 100rpx;
+}

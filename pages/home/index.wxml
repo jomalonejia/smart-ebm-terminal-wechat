@@ -1,0 +1,70 @@
+<view class="page">
+  <view class="main-center">
+    <image src="../image/temp.png" class="ledinfo-avatar"></image>
+    <view class="ledinfo-values">
+      <view class="data-row">
+        <text class="label">湿度：</text><text class="value">{{humidity}}</text><text class="unit">%</text>
+      </view>
+      <view class="data-row">
+        <text class="label">温度：</text><text class="value">{{temperature}}</text><text class="unit">℃</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="led-switch-group">
+    <view class="led-switch-item">
+      <image class="data-logo" src="../image/light.png"></image>
+      <text class="led-label">LED1</text>
+      <switch bindchange="onled1Change" checked="{{led1}}" color="#3d7ef9"></switch>
+    </view>
+
+    <view class="led-switch-item">
+      <image class="data-logo" src="../image/light.png"></image>
+      <text class="led-label">LED2</text>
+      <switch bindchange="onled2Change" checked="{{led2}}" color="#3d7ef9"></switch>
+    </view>
+
+    <view class="led-switch-item">
+      <image class="data-logo" src="../image/light.png"></image>
+      <text class="led-label">LED3</text>
+      <switch bindchange="onled3Change" checked="{{led3}}" color="#3d7ef9"></switch>
+    </view>
+  </view>
+
+  <view class="data-wrapper">
+    <view class="data">
+      <image class="data-logo" src="../image/fan.png"></image>
+      <view class="data-text">
+        <view class="data-title">
+          <text>风扇</text>
+          <switch bindchange="onFanChange" checked="{{fan}}" color="#3d7ef9"></switch>
+        </view>
+      </view>
+    </view>
+
+    <view class="data">
+      <image class="data-logo" src="../image/beep.png"></image>
+      <view class="data-text">
+        <view class="data-title">
+          <text>报警器</text>
+          <switch bindchange="onBeepChange" checked="{{beep}}" color="#3d7ef9"></switch>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="status-wrapper">
+    <text>风扇状态：{{fan_status}}</text>
+    <text>报警器状态：{{beep_status}}</text>
+  </view>
+
+  <text class="subheading">设备日志</text>
+
+  <view class="deviceState background-white">
+    <text class="text">{{deviceState}}</text>
+  </view>
+
+  <view class="devicelog">
+    <text>{{deviceLog}}</text>
+  </view>
+</view>

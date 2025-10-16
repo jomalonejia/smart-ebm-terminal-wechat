@@ -1,0 +1,29 @@
+<view class="page-body">
+  <!-- Top section with connect/disconnect buttons -->
+  <view class="btn-area top-section">
+    <view class="button-container">
+      <button type="primary" plain="true" class="btn" bindtap='connect'>连接</button>
+      <button type="warn" plain="true" class="btn" bindtap='disconnect'>断开</button>
+    </view>
+  </view>
+  
+  <!-- Bottom section with square grid buttons -->
+  <view class="grid-container">
+    <view class="grid-row">
+      <view class="grid-item">
+        <button type="primary" plain="true" class="square-btn" bindtap="navigateToHome">home</button>
+      </view>
+      <view class="grid-item">
+        <button type="primary" plain="true" class="square-btn" bindtap="navigateToAmmeter">ammeter</button>
+      </view>
+    </view>
+    <view class="grid-row">
+      <view class="grid-item">
+        <button type="primary" plain="true" class="square-btn" bindtap="navigateToFace">face</button>
+      </view>
+      <view class="grid-item">
+        <button type="primary" plain="true" class="square-btn" bindtap="test">test</button>
+      </view>
+    </view>
+  </view>
+</view>

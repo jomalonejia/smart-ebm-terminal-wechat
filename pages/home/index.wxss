@@ -1,0 +1,178 @@
+.page {
+  background-color: rgb(240, 240, 240);
+  font-size: 26rpx;
+  padding: 20rpx;
+}
+
+/* 居中主区域 */
+.main-center {
+  display: flex;
+  align-items: center;
+  gap: 30rpx;
+  margin-bottom: 30rpx;
+}
+
+.ledinfo-avatar {
+  width: 128rpx;
+  height: 128rpx;
+  border-radius: 20rpx;
+}
+
+.ledinfo-values {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #92adf0;
+  font-weight: 500;
+  gap: 10rpx;
+}
+
+.data-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6rpx;
+}
+
+.label {
+  font-weight: 600;
+  color: #666;
+}
+
+.value {
+  font-size: 32rpx;
+  color: #426ab3;
+}
+
+.unit {
+  font-size: 26rpx;
+  color: #888;
+}
+
+/* LED开关组 */
+.led-switch-group {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30rpx;
+}
+
+.led-switch-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90rpx;
+  gap: 10rpx;
+}
+
+.led-label {
+  font-size: 26rpx;
+  color: #333;
+}
+
+/* 图标样式 */
+.data-logo {
+  width: 80rpx;
+  height: 80rpx;
+}
+
+/* 设备和报警器容器 */
+.data-wrapper {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.data {
+  background-color: #fff;
+  width: 250rpx;
+  height: 150rpx;
+  border-radius: 20rpx;
+  display: flex;
+  padding: 20rpx 15rpx;
+  box-shadow: 0 0 5rpx #d6d6d6;
+  gap: 15rpx;
+}
+
+.data-text {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.data-title {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  font-size: 28rpx;
+  color: #000;
+  font-weight: 600;
+}
+
+/* 状态显示区域 */
+.status-wrapper {
+  display: flex;
+  justify-content: space-around;
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 40rpx;
+}
+
+/* 按钮区域 */
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40rpx;
+}
+
+.button-container {
+  border: 1px solid #aaa;
+  width: 150rpx;
+  height: 60rpx;
+  border-radius: 5rpx;
+  text-align: center;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  line-height: 60rpx;
+  font-size: 28rpx;
+  color: #333;
+  user-select: none;
+}
+
+.button-container:active {
+  background-color: #e0e0e0;
+}
+
+/* 日志区域 */
+.background-white {
+  background-color: #fff;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  margin-bottom: 20rpx;
+}
+
+.text {
+  font-size: 26rpx;
+  color: #1d953f;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.devicelog {
+  color: #426ab3;
+  font-size: 26rpx;
+  word-break: break-word;
+}
+
+/* 子标题 */
+.subheading {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: rgb(128, 128, 128);
+  margin-bottom: 10rpx;
+  padding-left: 10rpx;
+}

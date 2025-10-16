@@ -1,0 +1,49 @@
+<view class="container">
+  <view class="page-body">
+    <!-- 电量信息区域 -->
+    <view class="page-section">
+      <view class="section-title">电量信息</view>
+      <view class="info-box">
+        <text class="info-label">剩余电量：</text>
+        <text class="info-value">{{remainelectricity}} ws</text>
+        <view class="btn-wrapper">
+          <button class="action-btn query" bindtap='selectElectricity'>查询</button>
+        </view>
+      </view>
+    </view>
+
+    <!-- 充值区域 -->
+    <view class="page-section">
+      <view class="section-title">电量充值</view>
+      <view class="input-box">
+        <text class="input-label">输入要充值的电量</text>
+        <input 
+          class="input-field" 
+          type="text" 
+          value="{{searchContent}}" 
+          placeholder="{{placeholderContent}}" 
+          placeholder-class="placeholder" 
+          bindinput="handleInputChange"
+        />
+      </view>
+      <view class="btn-wrapper center">
+        <button class="action-btn submit" bindtap='submit'>充值</button>
+      </view>
+    </view>
+
+    <!-- 设备日志区域 -->
+    <view class="page-section">
+      <view class="section-title">设备日志</view>
+      <view class="log-box">
+        <text class="log-content">{{deviceState}}</text>
+      </view>
+    </view>
+
+    <!-- 设备详细信息 -->
+    <view class="page-section">
+      <view class="log-details">
+        <text>{{deviceLog}}</text>
+      </view>
+    </view>
+  </view>
+</view>
